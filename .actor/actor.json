@@ -1,0 +1,14 @@
+{
+  "actorSpecification": 1,
+  "name": "tiktok-public-profile-posts",
+  "title": "TikTok 公开作品与视频详情",
+  "description": "输入 TikTok 用户名、主页或视频链接，返回已核验的公开视频信息和采集摘要。",
+  "version": "0.1",
+  "buildTag": "latest",
+  "defaultMemoryMbytes": 2048,
+  "dockerfile": "./Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" }
+}

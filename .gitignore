@@ -1,0 +1,8 @@
+storage/
+node_modules/
+.env
+.env.*
+*.log
+*.pem
+*.key
+.npmrc

@@ -1,0 +1,35 @@
+{
+  "title": "TikTok 公开主页作品",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "profile": {
+      "title": "TikTok 用户名、主页或视频链接",
+      "type": "string",
+      "description": "输入 @用户名、完整主页地址或 https://www.tiktok.com/@用户名/video/数字ID。单条视频只返回该视频。",
+      "editor": "textfield",
+      "prefill": "@tiktok"
+    },
+    "limit": {
+      "title": "最多返回的视频数",
+      "type": "integer",
+      "description": "按发布时间倒序返回已核验的视频，首次测试建议填 5。",
+      "minimum": 1,
+      "maximum": 40,
+      "default": 20
+    },
+    "sampleOnly": {
+      "title": "仅获取公开嵌入页样本",
+      "type": "boolean",
+      "description": "适用于主页。只核验创作者嵌入页列出的少量作品，最多 10 条，不能视为完整列表。",
+      "default": false
+    },
+    "useApifyProxy": {
+      "title": "使用 Apify Proxy",
+      "type": "boolean",
+      "description": "仅在 Apify 云端运行时启用。使用平台默认代理，可能产生额外费用。",
+      "default": false
+    }
+  },
+  "required": ["profile"]
+}

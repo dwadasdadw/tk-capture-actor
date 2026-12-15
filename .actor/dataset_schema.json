@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "已核验的公开视频",
+      "transformation": {
+        "fields": ["handle", "url", "description", "publishedAt", "pinned", "views", "likes", "comments", "shares", "saves", "durationSeconds", "id", "authorId", "coverUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {"label": "视频链接", "format": "link"},
+          "description": {"label": "文案", "format": "text"},
+          "publishedAt": {"label": "发布时间", "format": "text"},
+          "views": {"label": "播放量", "format": "number"}
+        }
+      }
+    }
+  }
+}
